@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09T10:00",
+  "action": "create_carousel_post",
+  "params": {
+    "items": [
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/1.jpg",
+        "alt_text": "Titre : Ton armoire déborde ? Vends les vêtements et chaussures que tu ne portes plus"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/2.jpg",
+        "alt_text": "Astuce 1 : habit propre et repassé avant la photo"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/3.jpg",
+        "alt_text": "Astuce 2 : photo à plat ou sur cintre, fond uni, photo de l'étiquette"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/4.jpg",
+        "alt_text": "Astuce 3 : la taille exacte et les mesures"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/5.jpg",
+        "alt_text": "Astuce 4 : marque, matière et état décrits honnêtement"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/6.jpg",
+        "alt_text": "Astuce 5 : vendre en lot pour vendre plus vite"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-vetements/7.jpg",
+        "alt_text": "Publie tes habits sur senanos.com ou dans l'appli SenAnos, 0 commission"
+      }
+    ],
+    "caption": "Vendre ses vêtements d'occasion à Dakar et au Sénégal : 5 astuces 👗👟\n\nTon armoire déborde ? Propre et repassé, photo à plat sur fond uni, taille exacte, état honnête… et pense aux lots : une tenue complète part plus vite que trois pièces séparées. Publie sur senanos.com ou dans l'appli SenAnos, 0 commission.\n\n📤 Envoie ce post à quelqu'un dont l'armoire déborde 😄\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Mode"
+  },
+  "sujet": "Carrousel : vendre ses vêtements et chaussures (5 astuces)",
+  "annonce_du_jour": "aucune (senanos.com inaccessible depuis l'outil le 06/12)",
+  "statut": "à publier"
+}

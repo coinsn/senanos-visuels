@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07T10:00",
+  "action": "create_carousel_post",
+  "params": {
+    "items": [
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/1.jpg",
+        "alt_text": "Titre : Vendre depuis ton téléphone en 5 étapes avec l'appli SenAnos"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/2.jpg",
+        "alt_text": "Étape 1 : télécharge SenAnos sur l'App Store ou le Play Store"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/3.jpg",
+        "alt_text": "Étape 2 : prends 3 à 5 photos en pleine lumière, défauts compris"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/4.jpg",
+        "alt_text": "Étape 3 : écris un titre clair avec l'objet, la marque, le modèle et l'état"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/5.jpg",
+        "alt_text": "Étape 4 : fixe le bon prix en regardant les annonces similaires"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/6.jpg",
+        "alt_text": "Étape 5 : indique ta ville et publie, 0 commission"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-vendre-appli-5-etapes/7.jpg",
+        "alt_text": "Publie ton annonce sur l'appli SenAnos ou sur senanos.com, 0 commission"
+      }
+    ],
+    "caption": "Vendre sur téléphone au Sénégal : petites annonces Dakar avec l'appli SenAnos 📲\n\nJël ko foto, def sa prix, jaay ko ! Télécharge SenAnos (App Store ou Play Store), prends 3 à 5 photos, écris un titre clair, fixe ton prix, indique ta ville… et ton annonce est en ligne. 0 commission : ce que tu vends, tu le gardes.\n\n📌 Enregistre ce post pour ta prochaine vente.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #VendreEnLigne"
+  },
+  "sujet": "Carrousel : vendre depuis ton téléphone en 5 étapes (appli SenAnos)",
+  "annonce_du_jour": "aucune (senanos.com inaccessible depuis l'outil le 06/12)",
+  "statut": "à publier"
+}

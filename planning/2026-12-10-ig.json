@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10T18:00",
+  "action": "create_video_post",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-vendre-ordinateur.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Vendre un ordinateur portable d'occasion au Sénégal : les 4 étapes avant de publier 💻\n\n1. Sauvegarde tes fichiers\n2. Déconnecte tes comptes et réinitialise\n3. Note processeur, RAM, stockage et état de la batterie\n4. Photos avec l'écran allumé, le clavier et les prises\nPuis publie ton annonce sur senanos.com, 0 commission.\n\n📌 Enregistre cette vidéo pour le jour où tu vends.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Informatique"
+  },
+  "sujet": "Reel : vendre son ordinateur portable (4 étapes) — seed 12",
+  "annonce_du_jour": "aucune (senanos.com inaccessible depuis l'outil le 06/12)",
+  "statut": "à publier"
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08T18:00",
+  "action": "create_video_post",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-faux-livreur.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Acheter en ligne au Sénégal sans se faire avoir : l'arnaque « paie juste la livraison » 🚚⚠️\n\nLe vendeur t'envoie un « livreur » mais te demande de payer les frais d'abord ? Après la livraison viendront d'autres frais… 3 réflexes :\n1. Ne paie rien avant d'avoir vu l'article\n2. Il te presse ou change d'histoire ? Stop.\n3. Préfère la remise en main propre, dans un lieu public, en journée\n\n📤 Envoie cette vidéo à quelqu'un qui achète en ligne.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #AntiArnaque"
+  },
+  "sujet": "Reel : arnaque « paie juste la livraison » (3 réflexes) — seed 11",
+  "annonce_du_jour": "aucune (senanos.com inaccessible depuis l'outil le 06/12)",
+  "statut": "à publier"
+}
