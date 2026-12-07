@@ -87,3 +87,4 @@
 | 2026-12-09 19:00 | Photos TikTok | Vends les habits que tu ne portes plus | posts/2026-12/c-vendre-vetements/ | Programmé Metricool 456581796 |
 | 2026-12-10 19:00 | Vidéo TikTok | Vendre son ordinateur portable — seed 12 | reels/2026-12/reel-vendre-ordinateur.mp4 | Programmé Metricool 456581829 |
 | 2026-12-11 19:00 | Photo TikTok | Marse bu lépp, ci sa wet | posts/2026-12/marse-bu-lepp-appli.jpg | Programmé Metricool 456581856 — quota Metricool décembre : 10/20 |
+| 2026-12-07 16:34 (TikTok @senanos, via Metricool) | Vidéo TikTok | Pub annonce « Yara eau parfum » 15 000 F (Beauté & Cosmétiques), paroles en wolof (vidéo IA fournie par le propriétaire, 1280×720 passée en 1080×1920 fond flou, label IA, contenu de marque) — https://senanos.com/annonces/cmxc5r1zk001201oi8ry6u4lv | reels/2026-12/yara-parfum-wolof-9x16.mp4 | Metricool 457932833, en cours de publication (PUBLISHING) à 16 h 43 ; quota Metricool décembre : 11/20 |
