@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14T10:00",
+  "action": "create_carousel_post",
+  "sujet": "Carrousel : vendre son électroménager (frigo, clim, télé, machine à laver) — 5 conseils — annonce du jour : aucune (site inaccessible)",
+  "params": {
+    "items": [
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/1.jpg",
+        "alt_text": "Titre : Frigo, clim, télé, machine à laver, vends-les bien. 5 conseils SenAnos"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/2.jpg",
+        "alt_text": "Conseil 1 : nettoie l'appareil avant la photo"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/3.jpg",
+        "alt_text": "Conseil 2 : montre qu'il marche, appareil allumé, test sur place"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/4.jpg",
+        "alt_text": "Conseil 3 : marque, modèle et année d'achat, photo de l'étiquette"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/5.jpg",
+        "alt_text": "Conseil 4 : dimensions et aide pour le transport"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/6.jpg",
+        "alt_text": "Conseil 5 : dis la vérité sur l'état"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-electromenager/7.jpg",
+        "alt_text": "Il prend la poussière ? Vends-le. Publie ton annonce sur senanos.com ou l'appli SenAnos, 0 commission"
+      }
+    ],
+    "caption": "Vendre frigo, clim, télé d'occasion à Dakar et au Sénégal : 5 conseils 🧊📺\n\nTon électroménager prend la poussière ? Nettoie-le, montre qu'il marche, donne la marque, le modèle et les dimensions… et sois honnête sur l'état. L'acheteur sérieux, c'est celui qui n'a pas de surprise.\n\nSur senanos.com et l'appli SenAnos (App Store et Play Store), tu publies sans commission : ce que tu vends, tu le gardes.\n\n📌 Enregistre ce post pour le jour où tu vends.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Electromenager"
+  },
+  "statut": "à publier"
+}

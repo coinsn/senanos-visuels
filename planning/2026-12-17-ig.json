@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-17T18:00",
+  "action": "create_video_post",
+  "sujet": "Reel : vendre sa voiture en 4 étapes (papiers, factures d'entretien, photos plaque masquée, essai accompagné) — seed 14 — annonce du jour : aucune",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-vendre-voiture.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Vendre sa voiture d'occasion au Sénégal : 4 étapes avant de publier 🚗\n\nPapiers prêts (carte grise, visite technique, assurance), factures d'entretien, photos sous tous les angles avec la plaque masquée… et jamais d'essai sans toi.\n\n👉 Publie ton annonce sur senanos.com, lien dans la bio. 0 commission.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #VoitureOccasion"
+  },
+  "statut": "à publier"
+}

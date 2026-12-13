@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-15T18:00",
+  "action": "create_video_post",
+  "sujet": "Reel : arnaque « clique sur ce lien pour recevoir ton argent » (3 réflexes vendeur) — seed 13 — annonce du jour : aucune",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-faux-lien-paiement.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Vendre en ligne au Sénégal sans se faire arnaquer : le faux lien de paiement 🔗⚠️\n\n« Clique sur ce lien pour recevoir ton argent. » Pour recevoir de l'argent, tu n'as RIEN à faire : ni lien, ni code. Ne clique pas sur un lien d'un inconnu et ne donne jamais ton code secret, à personne.\n\n📤 Envoie cette vidéo à quelqu'un qui vend en ligne.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #AntiArnaque"
+  },
+  "statut": "à publier"
+}

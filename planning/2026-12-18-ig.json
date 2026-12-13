@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-18T10:00",
+  "action": "create_image_post",
+  "sujet": "Visuel : le défi du 31 décembre, vends 1 objet qui dort chez toi avant 2027 (remplace « Bons plans », site inaccessible)",
+  "params": {
+    "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/defi-31-decembre.jpg",
+    "alt_text": "Visuel SenAnos : le défi du 31 décembre, vends 1 objet qui dort chez toi avant 2027. Choisis, prends en photo, fixe ton prix, publie avec 0 commission sur senanos.com",
+    "caption": "Petites annonces Sénégal : le défi du 31 décembre 🎯\n\nVends 1 objet qui dort chez toi avant 2027. Un téléphone, une chaise, un sac, une console… Une photo, ton prix, ta ville, et c'est en ligne sur senanos.com ou l'appli SenAnos, 0 commission.\n\n💬 Tu relèves le défi ? Dis en commentaire ce que tu vas vendre 👇\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Defi2027"
+  },
+  "statut": "à publier"
+}
