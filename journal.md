@@ -102,3 +102,4 @@
 | 2026-12-17 19:00 | Vidéo TikTok | Vendre sa voiture en 4 étapes — seed 14 | reels/2026-12/reel-vendre-voiture.mp4 | Programmé Metricool 466428171 |
 | 2026-12-18 19:00 | Photo TikTok | Le défi du 31 décembre | posts/2026-12/defi-31-decembre.jpg | Programmé Metricool 466428188 — quota Metricool décembre : 15/20 |
 | 2026-12-15 14:02 (TikTok @senanos, via Metricool) | Vidéo TikTok | Pub annonce « KADJAR BLUE DCI 115 EDC WAVE » 6 700 000 F (véhicule en France, sous douane), voix wolof (vidéo IA fournie par le propriétaire, 2 parties de 8 s concaténées dans l'ordre partie 1 intérieur → partie 2 extérieur, 720×1280 agrandi en 1080×1920 lanczos, label IA, contenu de marque) — https://senanos.com/annonces/cmwz8t9yo000l01rzhlmi9jnk | reels/2026-12/kadjar-pub-wolof-1080.mp4 | Metricool 469407990 ; quota Metricool décembre : 16/20 |
+> 15/12 : TikTok Kadjar publié (https://www.tiktok.com/@senanos/video/7719516553753955606).
