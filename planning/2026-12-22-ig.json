@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-22T18:00",
+  "action": "create_video_post",
+  "sujet": "Arnaque du faux service client qui demande ton code : 3 réflexes — seed 15 — annonce du jour : aucune",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-faux-service-client.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Arnaque Wave / Orange Money au Sénégal : le faux « service client » qui demande ton code 📞⚠️\n\nUn « agent » t'appelle, te presse et demande ton code secret ? Raccroche.\n1. Ton code secret ne se donne à personne\n2. On te presse ? Méfie-toi\n3. Vérifie toi-même dans ton appli, jamais via le lien ou le numéro reçu\n\nAchète et vends en confiance sur senanos.com, 0 commission.\n\n📤 Envoie cette vidéo à quelqu'un de ta famille.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #AntiArnaque"
+  },
+  "statut": "à publier"
+}

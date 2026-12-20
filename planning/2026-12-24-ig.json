@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-24T18:00",
+  "action": "create_video_post",
+  "sujet": "Vendre sa console de jeux en 4 étapes — seed 16 — annonce du jour : aucune",
+  "params": {
+    "video_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/reels/2026-12/reel-vendre-console.mp4",
+    "share_to_feed": true,
+    "thumb_offset": 2000,
+    "caption": "Vendre sa console de jeux au Sénégal : 4 étapes avant de publier 🎮\n\nTa console dort dans un tiroir ? Teste-la avec les manettes, nettoie-la et déconnecte ton compte, liste tout ce qui est fourni (manettes, câbles, jeux, boîte) et prends une photo écran allumé.\n\nPublie ton annonce sur senanos.com, lien dans la bio. 0 commission.\n\n📤 Envoie ça à un gamer qui veut changer de console.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #JeuxVideo"
+  },
+  "statut": "à publier"
+}

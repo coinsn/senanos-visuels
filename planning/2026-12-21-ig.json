@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-21T10:00",
+  "action": "create_carousel_post",
+  "sujet": "Vendre les affaires d'enfants (jouets, poussette, habits) : 5 astuces — annonce du jour : aucune (site inaccessible)",
+  "params": {
+    "items": [
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/1.jpg",
+        "alt_text": "Titre : Jouets, poussette, habits trop petits : vends-les bien, logo SenAnos sur fond beige"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/2.jpg",
+        "alt_text": "Astuce 1 : lave et nettoie tout, habits pliés, jouets essuyés"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/3.jpg",
+        "alt_text": "Astuce 2 : vérifie qu'il ne manque rien, pièces, piles, chargeur, notice"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/4.jpg",
+        "alt_text": "Astuce 3 : donne l'âge ou la taille dans le titre de l'annonce"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/5.jpg",
+        "alt_text": "Astuce 4 : fais des lots, plusieurs habits ou jouets à un seul prix"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/6.jpg",
+        "alt_text": "Astuce 5 : sois honnête sur l'état pour rassurer les parents"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-affaires-enfants/7.jpg",
+        "alt_text": "Ils ont grandi ? Vends. Publie ton annonce sur senanos.com ou l'appli SenAnos, 0 commission"
+      }
+    ],
+    "caption": "Vendre jouets et habits d'enfants au Sénégal : 5 astuces pour les parents 🧸👕\n\nTes enfants ont grandi ? La poussette, les jouets et les habits trop petits peuvent servir à une autre famille près de chez toi. Lave, vérifie qu'il ne manque rien, indique l'âge ou la taille, fais des lots et sois honnête sur l'état.\n\nSur senanos.com et l'appli SenAnos (App Store et Play Store), tu publies sans commission : ce que tu vends, tu le gardes. Jënd ak jaay !\n\n📤 Envoie ce post à un parent qui a trop de jouets à la maison.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Enfants"
+  },
+  "statut": "à publier"
+}

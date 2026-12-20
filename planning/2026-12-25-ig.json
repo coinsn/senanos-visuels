@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-25T10:00",
+  "action": "create_image_post",
+  "sujet": "Bonnes fêtes : un cadeau en double ? Revends-le (remplace « Bons plans », site inaccessible)",
+  "params": {
+    "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/cadeau-en-double.jpg",
+    "alt_text": "Visuel SenAnos Bonnes fêtes : Un cadeau en double ? Garde-le neuf dans sa boîte, prends-le en photo, écris Neuf dans le titre, indique ta ville. Publie ton annonce sur senanos.com",
+    "caption": "Petites annonces Dakar et Sénégal : un cadeau en double ou qui ne te sert pas ? 🎁🎄\n\nBonnes fêtes de la part de SenAnos ! Ce cadeau en trop peut faire plaisir à quelqu'un près de chez toi. Garde-le neuf dans sa boîte, prends-le en photo, écris « Neuf » dans le titre et indique ta ville.\n\nTu as reçu quoi en double ? Dis-le en commentaire 👇\n\n👉 Publie ton annonce, lien dans la bio. 0 commission.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Cadeau"
+  },
+  "statut": "à publier"
+}

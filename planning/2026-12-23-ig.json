@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-23T10:00",
+  "action": "create_carousel_post",
+  "sujet": "Tu vends ton téléphone ? 5 choses à faire avant de le remettre — annonce du jour : aucune",
+  "params": {
+    "items": [
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/1.jpg",
+        "alt_text": "Titre : Tu vends ton téléphone ? Fais ça avant, logo SenAnos"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/2.jpg",
+        "alt_text": "Étape 1 : sauvegarde tes photos, contacts et discussions"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/3.jpg",
+        "alt_text": "Étape 2 : déconnecte ton compte Google ou ton identifiant Apple et tes applis"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/4.jpg",
+        "alt_text": "Étape 3 : remets le téléphone à zéro depuis les réglages"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/5.jpg",
+        "alt_text": "Étape 4 : retire ta puce et ta carte mémoire"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/6.jpg",
+        "alt_text": "Étape 5 : garde la boîte, le chargeur et la facture"
+      },
+      {
+        "image_url": "https://raw.githubusercontent.com/coinsn/senanos-visuels/main/posts/2026-12/c-preparer-telephone/7.jpg",
+        "alt_text": "Prêt à vendre ? Publie ton téléphone sur senanos.com ou l'appli SenAnos, 0 commission"
+      }
+    ],
+    "caption": "Vendre son téléphone d'occasion au Sénégal : 5 choses à faire avant de le remettre 📱\n\nSauvegarde tes données, déconnecte tes comptes (Google, Apple, réseaux, paiement), remets-le à zéro, retire ta puce et ta carte mémoire, et garde la boîte et la facture : elles prouvent que le téléphone est à toi.\n\nPublie-le ensuite sur senanos.com ou l'appli SenAnos (App Store et Play Store) : 0 commission.\n\n📌 Enregistre ce post pour le jour de la vente.\n\n#PetitesAnnonces #Dakar #Senegal #SenAnos #Telephone"
+  },
+  "statut": "à publier"
+}
